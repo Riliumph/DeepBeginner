@@ -16,7 +16,9 @@
 	},
 	"runArgs": [
 		"--hostname",
-		"dev-container"
+		"dev-container",
+		"--gpus",
+		"all",
 	],
 	"mounts": [
 		"source=${localEnv:HOME}/.gitconfig,target=/home/vscode/.gitconfig,type=bind,consistency=cached"
